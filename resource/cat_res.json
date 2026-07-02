@@ -1,0 +1,80 @@
+{
+	"groups": [
+		{
+			"keys": "game_background_jpg,game_title_png,button_start_png,button_restart_png,button_quit_png,button_share_png,cell_empty_png,cell_obstacled_png,game_obstacle_png,pannel_lose_png,pannel_win_png,sprite_cat_png,sprite_cat_json,sprite_catpose_png",
+			"name": "preload"
+		}
+	],
+	"resources": [
+		{
+			"name": "game_background_jpg",
+			"type": "image",
+			"url": "assets/Game_Background.jpg"
+		},
+		{
+			"name": "game_title_png",
+			"type": "image",
+			"url": "assets/Game_Title.png"
+		},
+		{
+			"name": "button_start_png",
+			"type": "image",
+			"url": "assets/Button_start.png"
+		},
+		{
+			"name": "button_restart_png",
+			"type": "image",
+			"url": "assets/Button_restart.png"
+		},
+		{
+			"name": "button_quit_png",
+			"type": "image",
+			"url": "assets/Button_quit.png"
+		},
+		{
+			"name": "button_share_png",
+			"type": "image",
+			"url": "assets/Button_share.png"
+		},
+		{
+			"name": "cell_empty_png",
+			"type": "image",
+			"url": "assets/Cell_empty.png"
+		},
+		{
+			"name": "cell_obstacled_png",
+			"type": "image",
+			"url": "assets/Cell_obstacled.png"
+		},
+		{
+			"name": "game_obstacle_png",
+			"type": "image",
+			"url": "assets/Game_Obstacle.png"
+		},
+		{
+			"name": "pannel_lose_png",
+			"type": "image",
+			"url": "assets/Pannel_lose.png"
+		},
+		{
+			"name": "pannel_win_png",
+			"type": "image",
+			"url": "assets/Pannel_win.png"
+		},
+		{
+			"name": "sprite_cat_png",
+			"type": "image",
+			"url": "assets/Sprite_cat.png"
+		},
+		{
+			"name": "sprite_cat_json",
+			"type": "json",
+			"url": "assets/Sprite_cat.json"
+		},
+		{
+			"name": "sprite_catpose_png",
+			"type": "image",
+			"url": "assets/Sprite_catpose.json"
+		}
+	]
+}
